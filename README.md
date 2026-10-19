@@ -23,6 +23,8 @@
 - **University (UTM):**
   - 👩‍💻 AIROST member
   - 🌕 PT UTM 25/26 committe
+  - 🎻 UTM Chinese Orchestra - GA
+  - 🏢 JKP KTDI
 
 - **Secondary School (SMK St Elizabeth):**
   - 📚 Vice President | SPBT 
