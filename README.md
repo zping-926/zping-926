@@ -4,18 +4,8 @@
 ---
 
 ### 🌟 About Me 
-- 🌍 **Based in:** Sibu, Sarawak
 - ✉️ **Contact:** bxyxhg26@gmail.com
 - 🧠 **Current Major:** Bachelor of Computer Science (Data Engineering)
-- 🚀  I'm currently working on my [e-portfolio](https://zping-926.github.io/)
-
-<br>
-
-### 🎓 Education 
-- **Bachelor of Computer Science (Data Engineering)** | University of Technology Malaysia (UTM) | 2025 - Present
-- **Foundation in Physical Science** | UTM SPACE | 2024-2025
-- **Secondary School** | SMK Saint Elizabeth | 2019-2023
-- **Primary School** | SJK(C) Su Lai |  2013-2018
 
 <br>
 
@@ -25,16 +15,6 @@
   - 🌕 PT UTM 25/26 committe
   - 🎻 UTM Chinese Orchestra - GA
   - 🏢 JKP KTDI
-
-- **Secondary School (SMK St Elizabeth):**
-  - 📚 Vice President | SPBT 
-  - 💰 Treasurer | Guidance and Career Club
-  - ✍️ Secretary | KRS
-  - 📚 Committee | School Magazine Editorial Board
-  - 📖 Committee | Library Society
-    
-- **Primary School (SJK(C)SU LAi):**
-  - 📚 Vice President | BSMM
 
 <br>
 
