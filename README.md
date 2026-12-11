@@ -9,35 +9,6 @@
 
 <br>
 
-### 📎 Avtivity & Position
-- **University (UTM):**
-  - 👩‍💻 AIROST member
-  - 🌕 PT UTM 25/26 committe
-  - 🎻 UTM Chinese Orchestra - GA
-  - 🏢 JKP KTDI
-
-<br>
-
-### 🛠️ Skills
-<p align="left">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" title="C++" width="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" width="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" title="Flutter" width="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code" width="40"/>
-</p>
-
-<br>
-
----
-
-## 📂 Project Portfolio
-
-| Project | Description | Tech Stack | My Contributions | Links |
-|:--------|:------------|:-----------|:-----------------|:------|
-| **Moodiary Health Tracker** | Mental wellness app with AI therapy chatbot & Firebase backend | Flutter, Firebase, Dart | • AI Setup<br>• Firebase integration<br>• UI development<br>• Release preparation | [Code](https://github.com/tifflyn/moodiary_health_tracker) • [Demo](https://github.com/tifflyn/moodiary_health_tracker#demo-responsive-ai-chatbot) |
-
-<br>
-
 ---
 
 ## 📩 Connect With Me <p align="left"> 
